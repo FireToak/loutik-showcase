@@ -10,6 +10,18 @@ Ta réponse doit contenir uniquement le résultat final, sans texte supplémenta
 
 Informations à prendre en compte :
 
+Charte graphique
+
+    Primaire (Bleu Pétrole) : #00687A (boutons, accents, liens actifs)
+
+    Accent (Corail / Terracotta) : #E8704C (touches subtiles, badges, dégradé)
+
+    Sombre (Abysses) : #061A23 (fond du Hero, 3e carte contrastée, footer)
+
+    Surfaces : #FFFFFF (fond principal) et #F8FAFC (sections secondaires)
+
+    Textes : #0F172A (titres) et #475569 (paragraphes)
+
 * [INSÉRER LES INFORMATIONS]
 
 ````markdown
