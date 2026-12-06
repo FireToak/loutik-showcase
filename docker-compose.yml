@@ -1,5 +1,9 @@
 services:
-  web:
-    build: .
+  # web:
+  #   build: .
+  #   ports:
+  #     - "8080:8080"
+  web-prod:
+    image: ghcr.io/firetoak/loutik-showcase:latest
     ports:
       - "8080:8080"
